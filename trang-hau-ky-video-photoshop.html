@@ -113,32 +113,84 @@
 .vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vcap{font-size:15px;color:#a6a5a1;margin:10px 0 0}
 </style>
+<style id="project-block">
+video{display:block;width:100%;border:1px solid #2c2c30;border-radius:8px;background:#000}
+img.doc{display:block;width:100%;max-width:340px;margin:0 auto;border:1px solid #2c2c30;border-radius:8px}
+.doc-cap{text-align:center}
+.flow{list-style:none;counter-reset:k;padding:0;margin:0}
+.flow>li{counter-increment:k;position:relative;padding:0 0 30px 56px}
+.flow>li::before{content:counter(k);position:absolute;left:0;top:-4px;width:36px;height:36px;border:2px solid var(--accent);border-radius:50%;color:var(--accent);font-weight:800;text-align:center;line-height:32px}
+.flow h3{margin:0 0 6px}
+.flow img{display:block;width:100%;border-radius:8px;border:1px solid #2c2c30}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px}
+.flow img.wide{max-width:520px}
+#ho-tro .card p{margin:0}
+</style>
 </head>
 <body>
 
 <section class="hero">
   <div class="wrap">
     <a class="back" href="index.html">← Về trang chính</a>
-    <span class="kicker">Dành cho anh em dựng video, chỉnh ảnh</span>
-    <h1>Làm xong rồi mà nhìn vẫn chưa ra chất?</h1>
-    <p class="lead">Anh em đã biết bấm phần mềm. Cái thiếu là mắt nhìn hậu kỳ: màu, ánh sáng, nhịp, cách ghép cho ăn nhập.</p>
+    <span class="kicker">Dành cho anh em học edit, làm nội dung</span>
+    <h1>Từ kịch bản tới video đăng được.</h1>
+    <p class="lead">Tui chỉ anh em dựng và chỉnh cho ra chất, kèm luôn khâu trước và sau: kịch bản, quay, giọng đọc, đăng kênh.</p>
     <div class="price-line"><b>Học phí từ 470.000đ đến 680.000đ mỗi buổi</b><span>1,5 giờ mỗi buổi · tùy nội dung học · số buổi và giá chính thức báo khi nhắn</span></div>
     <div class="cta-wrap"><a class="cta-pill" href="https://zalo.me/0908366024" target="_blank" rel="noopener">Nhắn Zalo Tui</a><span class="cta-sub">để có GIÁ và số buổi học cụ thể</span></div>
+  </div>
+</section>
+
+<section id="du-an">
+  <div class="wrap">
+    <span class="kicker">Dự án thật</span>
+    <h2>Di Sản Việt - Núi Bà Đen</h2>
+    <video controls preload="none" playsinline poster="media-hk/phim.jpg" src="media-hk/phim.mp4"></video>
+    <p class="vcap">Phim thành phẩm, 4 phút 48. Bối cảnh: Sun World Ba Den Mountain.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
     <span class="kicker">Có phải anh em không?</span>
-    <h2>Anh em có thấy mình ở đây không?</h2><ul class="checks"><li>Dựng xong, chỉnh xong rồi mà thành phẩm <b>nhìn vẫn chưa ra chất</b>.</li><li>Màu lệch, ánh sáng bệt, <b>không biết sửa chỗ nào</b>.</li><li>Ghép hình, ghép người vào cảnh <b>nhìn như dán đè</b>.</li><li>Clip đủ nội dung mà <b>người xem lướt qua</b>.</li></ul>
+    <h2>Anh em có thấy mình ở đây không?</h2><ul class="checks"><li>Dựng xong, chỉnh xong rồi mà thành phẩm <b>nhìn vẫn chưa ra chất</b>.</li><li>Màu lệch, ánh sáng bệt, <b>không biết sửa chỗ nào</b>.</li><li>Ghép hình, ghép người vào cảnh <b>nhìn như dán đè</b>.</li><li>Clip đủ nội dung mà <b>người xem lướt qua</b>.</li><li>Cầm máy lên mà <b>chưa biết kịch bản viết sao</b>.</li><li>Quay về tới nhà mới thấy <b>thiếu cảnh</b>.</li><li>Đăng đều mà kênh <b>chưa ai xem</b>.</li></ul>
   </div>
 </section>
 
-<section id="xem-video">
+<section id="quy-trinh">
   <div class="wrap">
-    <span class="kicker">Xem tui nói</span>
-    <h2 id="vh2" data-one="Xem tui nói thẳng">Xem tui nói thẳng</h2>
-    <div class="vgrid"><div class="vbox"><div class="vframe" role="button" tabindex="0" aria-label="Phát video: Layer mask là gì?" data-id="5FZvCKlVWH4" data-title="Layer mask là gì?"><img src="https://i.ytimg.com/vi/5FZvCKlVWH4/hqdefault.jpg" alt="Layer mask là gì?" loading="lazy"><span class="vplay" aria-hidden="true">&#9654;</span></div><p class="vcap">Layer mask: tô đen thì che, tẩy trắng thì hiện ra. 27 giây.</p></div><div class="vbox"><div class="vframe" role="button" tabindex="0" aria-label="Phát video: Thay Photoshop bằng AI?" data-id="NOLonKW4t5w" data-title="Thay Photoshop bằng AI?"><img src="https://i.ytimg.com/vi/NOLonKW4t5w/hqdefault.jpg" alt="Thay Photoshop bằng AI?" loading="lazy"><span class="vplay" aria-hidden="true">&#9654;</span></div><p class="vcap">Nhờ AI đổi bảng hiệu ban ngày sang ban đêm. 23 giây.</p></div></div>
+    <span class="kicker">Một dự án đi qua 5 khâu</span>
+    <h2>Tui làm dự án này thế nào</h2>
+    <ol class="flow">
+      <li><h3>Kịch bản</h3><p>Chốt kể chuyện gì, cho ai coi, cần quay những cảnh nào.</p></li>
+      <li><h3>Quay</h3><p>Ra hiện trường với điện thoại và gimbal.</p>
+        <div class="shots"><img src="media-hk/quay-1.jpg" alt="Duy quay tại sảnh" loading="lazy"><img src="media-hk/quay-2.jpg" alt="Duy cầm gimbal quay buổi lễ" loading="lazy"></div></li>
+      <li><h3>Dựng</h3><p>Chọn cảnh, cắt theo nhịp, chỉnh màu trên Premiere.</p></li>
+      <li><h3>Giọng đọc và phụ đề</h3><p>Lồng giọng, chạy phụ đề, trộn nhạc.</p>
+        <img class="wide" src="media-hk/voice.jpg" alt="Khung hình có phụ đề trong phim" loading="lazy"></li>
+      <li><h3>Đăng kênh</h3><p>Cắt bản ngang, bản dọc cho từng social.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="hau-truong">
+  <div class="wrap">
+    <span class="kicker">Hậu trường</span>
+    <h2>Đằng sau ống kính</h2>
+    <img class="doc" src="media-hk/hautruong-quay.jpg" alt="Duy cầm gimbal đang quay">
+    <p class="vcap doc-cap">Video đang chỉnh, tui up sau.</p>
+  </div>
+</section>
+
+<section id="ho-tro">
+  <div class="wrap">
+    <span class="kicker">Tui hỗ trợ gì</span>
+    <h2>Kẹt khâu nào, gỡ khâu đó</h2>
+    <div class="two">
+      <div class="card"><h3 class="gold">Kịch bản</h3><p>Ý tưởng, dàn cảnh, lời thoại.</p></div>
+      <div class="card"><h3 class="gold">Quay</h3><p>Góc máy, ánh sáng, danh sách cảnh cần lấy.</p></div>
+      <div class="card"><h3 class="gold">Dựng và chỉnh ảnh</h3><p>Premiere, Photoshop, màu, nhịp, ghép.</p></div>
+      <div class="card"><h3 class="gold">Xây kênh social</h3><p>Định hướng nội dung và cách đăng cho từng kênh.</p></div>
+    </div>
   </div>
 </section>
 
