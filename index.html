@@ -351,6 +351,11 @@ html{scroll-padding-top:72px}
 .hero>.gift-wrap{position:relative;z-index:2;margin:34px auto 0;text-align:center}
 .hero>.gift-wrap+.hero-lead{margin-top:0}
 </style>
+<style id="chips-hint">
+.hero-top .chips-hint{margin:16px 0 0;color:#c8a24a;font-weight:700;font-size:clamp(14px,1.25vw,17px);text-align:center}
+.hero-top .chips-hint+.chips{margin-top:6px}
+@media(min-width:901px){.hero-top{top:.6%}.hero-top .kicker{margin-bottom:6px}.hero-top .sub{margin-top:6px}.hero-top .chips-hint{margin-top:6px}}
+</style>
 </head>
 <body>
 
@@ -369,6 +374,7 @@ html{scroll-padding-top:72px}
       <span class="kicker">15 năm thực chiến</span>
       <h1>Nghề nằm phía sau cái file.</h1>
       <p class="sub">Cho anh em làm nghề thiết kế, in ấn, video. <strong>Chọn đúng nhóm của mình</strong>, tui chỉ ra khâu đang kẹt rồi gỡ từ đó.</p>
+      <p class="chips-hint">Bấm vô Nhóm của mình để xem chi tiết</p>
       <div class="chips" role="group" aria-label="Chọn nhóm của bạn">
         <button class="chip" type="button" data-g="0"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 15c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg></span><span class="cn">Nhóm 1</span><span class="ct">Mới vô nghề</span></button>
         <button class="chip" type="button" data-g="1"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5"/><path d="M6 11l6-6 6 6"/><path d="M5 20h14"/></svg></span><span class="cn">Nhóm 2</span><span class="ct">Nâng tay nghề</span></button>
